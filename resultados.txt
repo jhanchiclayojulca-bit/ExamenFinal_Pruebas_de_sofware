@@ -1,0 +1,7 @@
+RESULTADOS - Pregunta 4 (JMeter)
+Servicio: GET https://quickpizza.grafana.com/api/quotes
+Configuración: 10 usuarios, ramp-up 10 s, 5 repeticiones
+
+Peticiones ejecutadas : 50
+Tiempo promedio       : 264 ms
+Porcentaje de error   : 0.00 %
